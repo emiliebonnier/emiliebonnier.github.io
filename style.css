@@ -1,0 +1,105 @@
+body {
+    background-color: #1a1a2e;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+h1 { color: #e74c3c; }
+
+h2 { color: #3498db }
+
+ul, ol {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 15px 30px;
+    border-radius: 8px;
+}
+
+img {
+    border-radius: 10px;
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+}
+
+a {
+    color: #e74c3c;
+}
+
+nav {
+  background-color: #16213e;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #e74c3c;
+}
+
+section {
+  background-color: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.section-hero {
+  border-left: 4px solid #e74c3c;
+  padding-left: 20px;
+}
+
+.texte-intro {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.conteneur {
+    display: flex;
+}
+
+.flex-conteneur {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.carte {
+  background-color: #e74c3c;
+  color: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.carte:hover {
+  background-color: #3498db;
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    nav a {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .flex-conteneur {
+        flex-direction: column;
+        align-items: center;
+    }
+}    
